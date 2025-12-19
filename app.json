@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "imposter-game",
+    "name": "who is imposter?",
     "slug": "imposter-game",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/images/icon.png",
+    "icon": "assets/images/imposter_1 (1).png",
     "scheme": "impostergame",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
@@ -19,14 +19,14 @@
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.mahesh_10.impostergame"
     },
     "web": {
-      "output": "static",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
       [
         "expo-splash-screen",
         {
@@ -40,9 +40,10 @@
         }
       ]
     ],
-    "experiments": {
-      "typedRoutes": true,
-      "reactCompiler": true
+    "extra": {
+      "eas": {
+        "projectId": "8ead8064-06bd-4a1f-ac23-88fa96d00718"
+      }
     }
   }
 }
